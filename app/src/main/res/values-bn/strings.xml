@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmoothZoom</string>
+    <string name="tagline">সিনেমাটিক মসৃণ জুম ক্যামেরা ও এডিটর</string>
+    <string name="btn_record">মসৃণ জুম দিয়ে ভিডিও করুন</string>
+    <string name="btn_edit">গ্যালারি থেকে ভিডিও এডিট করুন</string>
+
+    <string name="perm_denied">ক্যামেরার অনুমতি দরকার</string>
+    <string name="no_camera">এই ফোনে এই ক্যামেরাটি নেই</string>
+    <string name="cam_target">লক্ষ্য জুম</string>
+    <string name="cam_time">সময়</string>
+    <string name="cam_sun">অটো ডার্ক (সূর্য মোড)</string>
+    <string name="cam_autostart">রেকর্ডের সাথে জুম শুরু</string>
+    <string name="cam_zoom_in">জুম ইন</string>
+    <string name="cam_zoom_out">জুম আউট</string>
+    <string name="cam_saved">সেভ হয়েছে। এডিটর খুলছি…</string>
+    <string name="cam_error">রেকর্ডিং ব্যর্থ (%1$d)</string>
+    <string name="cam_stab">স্টেবিলাইজ</string>
+
+    <string name="editor_title">এডিটর</string>
+    <string name="editor_filters">ফিল্টার</string>
+    <string name="editor_zoom">মসৃণ জুম ইফেক্ট</string>
+    <string name="editor_end">শেষ জুম</string>
+    <string name="editor_start">শুরু</string>
+    <string name="editor_len">দৈর্ঘ্য</string>
+    <string name="editor_focus_hint">জুমের কেন্দ্র (যেমন সূর্য) বেছে নিতে ভিডিওতে ট্যাপ করুন</string>
+    <string name="editor_res">এক্সপোর্ট কোয়ালিটি</string>
+    <string name="res_original">অরিজিনাল</string>
+    <string name="res_1080">1080p</string>
+    <string name="res_4k">4K</string>
+    <string name="hint_4k">4K Ultra ফিল্টার ভিডিওকে 3840×2160-তে বড় করে ও শার্প করে। আসল 4K ফুটেজে সবচেয়ে ভালো দেখায়।</string>
+    <string name="editor_export">এক্সপোর্ট</string>
+    <string name="editor_cancel">বাতিল</string>
+    <string name="editor_exporting">এক্সপোর্ট হচ্ছে…</string>
+    <string name="editor_done">Movies/SmoothZoom-এ সেভ হয়েছে</string>
+    <string name="editor_share">শেয়ার</string>
+    <string name="editor_fail">এক্সপোর্ট ব্যর্থ: %1$s</string>
+    <string name="editor_open_fail">এই ভিডিও খোলা যায়নি</string>
+</resources>

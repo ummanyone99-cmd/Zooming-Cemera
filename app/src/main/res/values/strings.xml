@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmoothZoom</string>
+    <string name="tagline">Cinematic smooth-zoom camera and editor</string>
+    <string name="btn_record">Record with smooth zoom</string>
+    <string name="btn_edit">Edit a video from gallery</string>
+
+    <string name="perm_denied">Camera permission is required</string>
+    <string name="no_camera">This camera is not available on this phone</string>
+    <string name="cam_target">Target</string>
+    <string name="cam_time">Time</string>
+    <string name="cam_sun">Auto-darken (sun mode)</string>
+    <string name="cam_autostart">Start zoom with recording</string>
+    <string name="cam_zoom_in">Zoom in</string>
+    <string name="cam_zoom_out">Zoom out</string>
+    <string name="cam_saved">Saved. Opening editor…</string>
+    <string name="cam_error">Recording failed (%1$d)</string>
+    <string name="cam_stab">Stabilize</string>
+
+    <string name="editor_title">Editor</string>
+    <string name="editor_filters">Filters</string>
+    <string name="editor_zoom">Smooth zoom effect</string>
+    <string name="editor_end">End zoom</string>
+    <string name="editor_start">Start at</string>
+    <string name="editor_len">Length</string>
+    <string name="editor_focus_hint">Tap the video to choose the zoom focus (for example the sun)</string>
+    <string name="editor_res">Export quality</string>
+    <string name="res_original">Original</string>
+    <string name="res_1080">1080p</string>
+    <string name="res_4k">4K</string>
+    <string name="hint_4k">The 4K Ultra filter upscales to 3840×2160 and sharpens. Real 4K footage looks best.</string>
+    <string name="editor_export">Export</string>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_exporting">Exporting…</string>
+    <string name="editor_done">Saved to Movies/SmoothZoom</string>
+    <string name="editor_share">Share</string>
+    <string name="editor_fail">Export failed: %1$s</string>
+    <string name="editor_open_fail">Could not open this video</string>
+</resources>
