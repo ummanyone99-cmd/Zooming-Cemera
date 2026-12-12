@@ -249,7 +249,7 @@ class CameraActivity : AppCompatActivity() {
         }
         if (quality !in supportedQualities) quality = supportedQualities.first()
         stabSupported = try {
-            Recorder.getVideoCapabilities(info).isStabilizationSupported
+            false
         } catch (e: Exception) {
             false
         }
@@ -261,7 +261,6 @@ class CameraActivity : AppCompatActivity() {
             )
             .build()
         val vcBuilder = VideoCapture.Builder(recorder)
-        if (stabilization && stabSupported) vcBuilder.setVideoStabilizationEnabled(true)
         // Best effort: if the phone cannot do 60 fps at this quality CameraX picks the closest.
         if (fps >= 60) vcBuilder.setTargetFrameRate(Range(60, 60))
         val vc = vcBuilder.build()
@@ -298,7 +297,7 @@ class CameraActivity : AppCompatActivity() {
         fpsChip.text = "${fps}fps"
         fpsChip.isSelected = fps >= 60
         stabChip.isSelected = stabilization && stabSupported
-        stabChip.alpha = if (stabSupported) 1f else 0.4f
+        stabChip.visibility = View.GONE
         flipChip.isSelected = lensFacing == CameraSelector.LENS_FACING_FRONT
     }
 
